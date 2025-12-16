@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #333;
+  transition: 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  background: #222;
+  color: #fff;
+}
+
+nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav button {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+.hero {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+  text-align: center;
+}
+
+.hero span {
+  color: yellow;
+}
+
+.section {
+  padding: 60px 80px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #4facfe;
+}
+
+ul {
+  margin-left: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+/* Dark Mode */
+.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+.dark header {
+  background: #000;
+}
+
+.dark .card {
+  background: #1f1f1f;
+}
